@@ -1,7 +1,6 @@
 import QtQuick
 import qs.Commons
 import qs.Commons as Commons
-import "."
 import "Model.js" as Model
 
 // Positions are relative to the observer; vessel course controls the symbol orientation.
