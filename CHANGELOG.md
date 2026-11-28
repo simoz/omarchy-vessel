@@ -9,6 +9,8 @@ version commit. From 0.7.1 onward, version headings link to release tags.
 
 ## Unreleased
 
+## [0.9.1](https://github.com/simoz/omarchy-vessel/releases/tag/v0.9.1) — 2026-11-28
+
 ### Changed
 
 - Check in `tests/run` that `qmldir` declares every QML component and that
