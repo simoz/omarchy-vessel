@@ -9,6 +9,23 @@ version commit. From 0.7.1 onward, version headings link to release tags.
 
 ## Unreleased
 
+## [0.9.1](https://github.com/simoz/omarchy-vessel/releases/tag/v0.9.1) — 2026-11-28
+
+### Changed
+
+- Check in `tests/run` that `qmldir` declares every QML component and that
+  palette references are qualified, since neither `qmllint` nor
+  `omarchy plugin validate` reports these.
+
+### Fixed
+
+- Load the widget on Qt 6.12, where it failed with "Type Radar unavailable" and,
+  once loaded, lost its colors. `qmldir` now declares every component, because
+  the shell resolves only declared types, and palette colors are read through
+  `Commons.Color`, which QtQuick's new `Color` type cannot shadow. Restart the
+  shell after updating (`omarchy-restart-shell`): a plugin reload can keep the
+  previous `qmldir`.
+
 ## [0.9.0](https://github.com/simoz/omarchy-vessel/releases/tag/v0.9.0) — 2026-09-27
 
 ### Added

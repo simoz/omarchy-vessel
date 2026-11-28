@@ -64,6 +64,12 @@ still require testing on Omarchy. The host API targets the `quattro` branch.
 
 ## Code layout
 
+Declare every QML component in `qmldir`. The shell loads the plugin through
+`qs://` URLs, where undeclared sibling types do not resolve, although `file://`
+loads, `qmllint` and `omarchy plugin validate` accept them. Read the palette as
+`Commons.Color`, with `import qs.Commons as Commons`: from Qt 6.12, QtQuick's own
+`Color` type shadows an unqualified `Color`. `tests/qml.test.cjs` checks both.
+
 Code comments are in English. Python formatting and import checks use
 `ruff.toml`; Ruff is an optional development tool, not a plugin dependency:
 
